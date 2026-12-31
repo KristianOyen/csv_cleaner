@@ -34,7 +34,7 @@ def clean_dates(df, column):
     df[column] = (
         df[column]
         .str.strip()
-        .str.replace(r"(\d{4})-(\d{2})-(\d{2})", r"\3/\2/\1", regex=True) #english calender
+        .str.replace(r"(\d{4})-(\d{2})-(\d{2})", r"\3/\2/\1", regex=True) # YYYY-MM-DD
     )
     df[column] = pd.to_datetime(df[column], format= "%d/%m/%Y", errors="coerce")
     return df
