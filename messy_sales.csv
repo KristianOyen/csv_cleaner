@@ -1,0 +1,13 @@
+ Order ID ,Customer Name, ORDER DATE,Amount ,country
+1001,  anna   smith ,05/01/2026,"$1,200.50",usa
+1002,JOHN BROWN,06/01/2026,85.00, USA
+1003,maria Garcia,2026-01-07,$40,Spain
+1003,maria Garcia,2026-01-07,$40,Spain
+1004,Liam Jones,31/02/2026,99.90,uk
+1005,,09/01/2026,$150.00,UK
+1006,emma  WILSON,10/01/2026,abc,Norway
+1007,Noah Lee,,220.00,norway
+1008, Olivia Clark,12/01/2026,"2,500.00 ",SPAIN
+1009,james hall,13/01/2026,,usa
+1010,Sofia Berg ,14/01/2026,-60.00,Norway
+1008,olivia clark,12/01/2026,"$2,500.00",Spain
